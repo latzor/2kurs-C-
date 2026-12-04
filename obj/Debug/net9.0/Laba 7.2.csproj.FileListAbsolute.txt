@@ -1,0 +1,135 @@
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\bin\Debug\net9.0\appsettings.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\bin\Debug\net9.0\libman.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\bin\Debug\net9.0\Laba 7.2.staticwebassets.runtime.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\bin\Debug\net9.0\Laba 7.2.staticwebassets.endpoints.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\bin\Debug\net9.0\Laba 7.2.exe
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\bin\Debug\net9.0\Laba 7.2.deps.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\bin\Debug\net9.0\Laba 7.2.runtimeconfig.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\bin\Debug\net9.0\Laba 7.2.dll
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\bin\Debug\net9.0\Laba 7.2.pdb
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\Laba 7.2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\Laba 7.2.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\Laba 7.2.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\Laba 7.2.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\Laba 7.2.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\Laba 7.2.RazorAssemblyInfo.cache
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\Laba 7.2.RazorAssemblyInfo.cs
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\scopedcss\bundle\Laba 7.2.styles.css
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\scopedcss\projectbundle\Laba 7.2.bundle.scp.css
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\d9rwzy4igy-87ctxqa3i9.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\fmf2hg1ihj-61n19gt1b8.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\63nsm1hn6v-xtxxf3hu2r.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\g1ed4fd3b0-bqjiyaj88i.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\jy28zlfxh0-c2jlpeoesf.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\rdalbxrr7u-erw9l3u2r3.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\xbzd6qry30-aexeepp0ev.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\sib1bf7cf2-d7shbmvgxk.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\smjp3r0xxe-ausgxo2sd3.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\0wmqpha4b3-k8d9w2qqmf.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\7emn2alkbe-cosvhxvwiu.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\9wmipo0ncy-ub07r2b239.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\ccbovagffi-fvhpjtyr6v.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\xt6m83kdwr-b7pk76d08c.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\jm7ghqzg19-fsbi9cje9m.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\4exccq6mhl-rzd6atqjts.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\6xl7253cs4-ee0r1s7dh0.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\447crscsn7-dxx9fxp4il.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\rv6pezele5-jd9uben2k1.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\kzz2w9qgvr-khv3u5hwcm.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\5uiyhvjzpg-r4e9w2rdcm.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\8l8oykwtid-lcd1t2u6c8.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\ua20d06iec-c2oey78nd0.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\pibqly8q04-tdbxkamptv.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\ivjdfr2u9c-j5mq2jizvt.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\qzsfw7ey67-06098lyss8.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\wc1scldal8-nvvlpmu67g.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\6g7c6jcp6u-s35ty4nyc5.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\7mhvfq4tar-pj5nd1wqec.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\hnhrg6e32v-46ein0sx1k.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\5lbnul9xrt-v0zj4ognzu.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\ye61rej8xz-37tfw0ft22.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\jfipio6il8-hrwsygsryq.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\anuixcqj4o-pk9g2wxc8p.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\cv3e2g0uif-ft3s53vfgj.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\5fsnyju5y1-6cfz1n2cew.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\7jm6ig2x2w-6pdc2jztkx.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\20jd4kdwjr-493y06b0oq.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\gkvwrsewg7-iovd86k7lj.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\39mvgswlg9-vr1egmr9el.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\aohbnoxn6g-kbrnm935zg.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\e4lnv5eg4g-jj8uyg4cgr.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\6opav1imvp-y7v9cxd14o.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\idddvushs3-notf2xhcfb.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\4pctssfcch-h1s4sie4z3.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\76fa6x65zy-63fj8s7r0e.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\zb5dv0z1y6-0j3bgjxly4.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\azamk7fs2t-2tdvziitwh.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\arjw9z3t0e-g4w1ivf5gb.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\d88jfexggs-b537z808ri.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\w0iwq9utkj-cx3j1sefj7.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\wijdq2wloi-0auf2aotrh.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\befx0utwto-4rjr4tvwff.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\kd3hkjnidh-vxiownu8xo.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\q5108mk1od-8nrykdnkdq.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\x16ngm92b1-nwz92ddqme.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\vzxjtoo808-5j19tt6mpb.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\6rwyskym6q-b6bnqiq5w1.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\fvj3a5u1cn-b9v6kuazkr.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\skcqgbdc70-9o315o1jwc.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\1m1b25cyaf-f32b8o47iy.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\3lvhpqlv7m-iveecii03d.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\fffrwz150h-x38fgwz1cx.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\mf27diwpgx-25qdrcwt39.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\rggu5ca8zg-3qb7pj0hxq.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\djio1rdp38-5qlnj7z6n1.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\ghxq5kau65-lbsnzoco5w.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\yrj85jmuuh-zaoyut1yab.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\t955tovxeh-3hrpae16wo.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\l2qqag8nwt-7r440evgme.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\2dt249b3wb-6k0vczu15u.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\dbovfmdqog-gujvnc0xst.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\0rgjg3a667-0xxmpmxdya.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\d6yb552ial-50mty2zurs.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\zoo9ub58ul-8sxhvwe029.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\2rgezpwdyb-q7byax9dbd.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\6107t4otwo-0b1zneaf6y.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\hrzja0lvlf-uwu62a87vj.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\s3m94ad6tu-3xx9bhq1j1.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\4gugshzffu-1ukxg76kxa.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\dap2zck8rc-29ypxbvxit.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\qz6yiw5u7k-va0gp6j3p8.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\ozz295nikc-rxqm4uwxbl.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\9gwvlo4rex-rjc8c2iue5.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\5mn67nvunc-47otxtyo56.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\fn1ycojv3s-4v8eqarkd7.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\5oa2rslafw-356vix0kms.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\guussu7c4t-83jwlth58m.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\ah6f5vcgm2-mrlpezrjn3.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\w8q4ms65ka-lzl9nlhx6b.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\ly7yeqy45q-ag7o75518u.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\gsgixi9zug-x0q3zqp4vz.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\jwb369hcud-0i3buxo5is.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\at6s5q7005-o1o13a6vjx.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\igihtyto3q-ttgo8qnofa.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\2qdfosnvkd-2z0ns9nrw6.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\tlzcdhd3k1-muycvpuwrr.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\9veiy2ccws-87fc7y1x7t.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\f4py8j0c1l-mlv21k5csn.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\59u5y2mfju-98ifvtyhj7.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\compressed\eeye229ga7-98ifvtyhj7.gz
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\Laba 7.2.dll
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\refint\Laba 7.2.dll
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\Laba 7.2.pdb
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\Laba 7.2.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Рабочий стол\3 laba C#\Laba 7.2\Laba 7.2\obj\Debug\net9.0\ref\Laba 7.2.dll
