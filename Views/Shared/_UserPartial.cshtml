@@ -1,0 +1,16 @@
+﻿@await Component.InvokeAsync("Cart")
+<div class="dropdown ms-4 nav-color">
+    <div class="dropdown-toggle" id="dropdownMenuButton"
+         data-bs-toggle="dropdown" aria-expanded="false" style="cursor: pointer;">
+        <img src="~/images/avatar.jpg" width="30" alt="User" class="rounded" />
+    </div>
+    <div class="dropdown-menu dropdown-menu-end" aria-labelledby="dropdownMenuButton">
+        <div class="dropdown-item-text px-3">
+            <img src="~/images/avatar.jpg" width="50" alt="User" class="rounded mb-1" />
+            <div>user@mail.ru</div>
+        </div>
+        <div class="dropdown-divider"></div>
+        <a class="dropdown-item px-3" asp-controller="Product" asp-action="UserProducts">Мои товары</a>
+        Log off</a>
+    </div>
+</div>
